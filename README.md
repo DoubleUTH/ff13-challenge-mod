@@ -1,0 +1,1 @@
+Uses https://github.com/Surihix/WhiteBinTools to unpack bin files in FINAL FANTASY XIII\white_data\sys
